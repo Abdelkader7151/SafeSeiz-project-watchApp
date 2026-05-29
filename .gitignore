@@ -1,0 +1,59 @@
+﻿# --- AI / ML (regenerate locally) ---
+data/
+cache/
+pipeline/
+saved_model.pt
+mobile_model.pt
+mobile_model.tflite
+mobile_model_tf/
+__pycache__/
+*.pyc
+venv/
+
+# --- Android / Gradle ---
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.kotlin/
+**/.kotlin/
+*.salive
+
+# Gradle wrapper distribution (download via wrapper, do not commit)
+gradle-*-bin.zip
+
+# --- IDE ---
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# --- JVM crash / replay logs ---
+hs_err_pid*.log
+replay_pid*.log
+
+# --- APK / binaries ---
+*.apk
+*.aab
+*.dex
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- Flutter (safeseiz module) ---
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# --- Secrets / keys ---
+*.jks
+*.keystore
+.env
+.env.*
+
+# --- Local runtime / sample data ---
+readings_*.csv
